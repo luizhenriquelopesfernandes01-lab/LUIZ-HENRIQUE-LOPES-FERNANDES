@@ -96,7 +96,9 @@
   .edu-link:hover { text-decoration: underline; }
 
   /* PROJETOS */
-  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .proj-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+  .proj-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
   .proj {
     background: var(--card); border: 1px solid var(--border); border-radius: 14px;
     padding: 32px; transition: border-color .2s, transform .2s;
@@ -129,6 +131,8 @@
 
   /* RESPONSIVE */
   @media (max-width: 768px) {
+    .projects-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .proj { padding: 24px; }
     .about-grid { grid-template-columns: 1fr; gap: 32px; }
     .edu-card { grid-template-columns: 1fr; gap: 10px; text-align: left; }
     nav ul { gap: 14px; }
@@ -418,6 +422,21 @@
           Treinamentos.
         </p>
         <a href="https://github.com/luizhenriquelopesfernandes01-lab/Automa-o-de-cadastro-de-produtos-" class="proj-link" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+      </article>
+
+      <article class="proj">
+        <div class="proj-top">
+          <span class="proj-num">04</span>
+          <span class="proj-tag">HTML5 • CSS3</span>
+        </div>
+        <h5>Portal de Torneio de eSports</h5>
+        <p>
+          Site multipáginas feito em HTML e CSS para apresentar a classificação
+          do torneio e os perfis das equipes FURIA, LOUD e Imperial.
+        </p>
+        <div class="proj-links">
+          <a href="https://github.com/luizhenriquelopesfernandes01-lab/portal-de-torneio" class="proj-link" target="_blank" rel="noopener">Ver código no GitHub ↗</a>
+        </div>
       </article>
 
     </div>
